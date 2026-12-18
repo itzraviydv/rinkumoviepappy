@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 
-<!-- Meta Pixel Code -->
+  <!-- Meta Pixel Code -->
 <script>
 !function(f,b,e,v,n,t,s)
 {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -12,281 +12,256 @@ n.queue=[];t=b.createElement(e);t.async=!0;
 t.src=v;s=b.getElementsByTagName(e)[0];
 s.parentNode.insertBefore(t,s)}(window, document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1177141964737463');
+fbq('init', '1467551212025332');
 fbq('track', 'PageView');
 </script>
 <noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1177141964737463&ev=PageView&noscript=1"
+src="https://www.facebook.com/tr?id=1467551212025332&ev=PageView&noscript=1"
 /></noscript>
 <!-- End Meta Pixel Code -->
-
-
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Official Study Hub - Gotam Jha</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-      -webkit-tap-highlight-color: transparent;
-    }
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latest Movies & Web Series - Join Telegram Channel</title>
+    <!-- Load Tailwind CSS for responsive utility styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Google Fonts matching the screenshot's bold serif display & clean sans look -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&family=Montserrat:wght@600;700;800;900&display=swap" rel="stylesheet">
 
-    body {
-      background-color: #0b111e;
-      color: #ffffff;
-      min-height: 100vh;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      padding: 20px 16px;
-    }
+    <style>
+        /* Custom base styles for the dark neon midnight theme */
+        body {
+            background-color: #030510;
+            background-image:
+                radial-gradient(circle at 50% 0%, rgba(0, 242, 255, 0.08) 0%, transparent 55%),
+                radial-gradient(circle at 50% 100%, rgba(0, 140, 255, 0.08) 0%, transparent 55%);
+            font-family: 'Montserrat', sans-serif;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
 
-    /* Main Container Card */
-    .card {
-      background: linear-gradient(180deg, #121929 0%, #0d1424 100%);
-      border: 1px solid #1e293b;
-      border-radius: 28px;
-      width: 100%;
-      max-width: 380px;
-      padding: 32px 20px 28px;
-      text-align: center;
-      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.45);
-      position: relative;
-    }
+        .font-display {
+            font-family: 'Cinzel', Georgia, serif;
+        }
 
-    /* Top Badge */
-    .top-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 6px 14px;
-      border-radius: 999px;
-      border: 1px solid #7c5826;
-      background: rgba(30, 24, 16, 0.6);
-      color: #e5b364;
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 1px;
-      text-transform: uppercase;
-      margin-bottom: 24px;
-    }
+        /* Glowing neon cyan card border */
+        .neon-card {
+            background: linear-gradient(180deg, #06091e 0%, #09061a 50%, #040717 100%);
+            border: 2.5px solid #00f2ff;
+            box-shadow:
+                0 0 18px rgba(0, 242, 255, 0.45),
+                0 0 42px rgba(0, 242, 255, 0.22),
+                inset 0 0 24px rgba(0, 242, 255, 0.12);
+        }
 
-    .status-dot {
-      width: 6px;
-      height: 6px;
-      background-color: #22c55e;
-      border-radius: 50%;
-      box-shadow: 0 0 8px #22c55e;
-    }
+        /* Cyan gradient circle inside the top white badge */
+        .badge-circle {
+            background: linear-gradient(180deg, #42ffff 0%, #00d8f5 55%, #00a8e8 100%);
+            box-shadow: inset 0 2px 8px rgba(255, 255, 255, 0.55);
+        }
 
-    /* Profile Avatar Section */
-    .avatar-wrapper {
-      position: relative;
-      width: 108px;
-      height: 108px;
-      margin: 0 auto 16px;
-    }
+        /* Glowing cyan star icons flanking the main heading */
+        .neon-star {
+            filter: drop-shadow(0 0 8px rgba(0, 242, 255, 0.95));
+            animation: twinkle 2.4s ease-in-out infinite alternate;
+        }
 
-    .avatar-img {
-      width: 100%;
-      height: 100%;
-      border-radius: 22px;
-      object-fit: cover;
-      border: 2px solid #334155;
-      display: block;
-      background-color: #1e293b;
-    }
+        @keyframes twinkle {
+            0% {
+                transform: scale(0.92);
+                filter: drop-shadow(0 0 5px rgba(0, 242, 255, 0.7));
+            }
+            100% {
+                transform: scale(1.1);
+                filter: drop-shadow(0 0 12px rgba(0, 242, 255, 1));
+            }
+        }
 
-    /* Verified Badge */
-    .verified-badge {
-      position: absolute;
-      bottom: -6px;
-      right: -6px;
-      width: 26px;
-      height: 26px;
-      background: #0284c7;
-      border-radius: 50%;
-      border: 2px solid #0f172a;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.3);
-    }
+        /* Pill banner below subtitle */
+        .neon-pill {
+            background: linear-gradient(90deg, #00c6ff 0%, #42f5ff 50%, #00b8ff 100%);
+            border: 1.5px solid #9df9ff;
+            box-shadow:
+                0 0 14px rgba(0, 242, 255, 0.5),
+                inset 0 1px 4px rgba(255, 255, 255, 0.7);
+        }
 
-    .verified-badge svg {
-      width: 14px;
-      height: 14px;
-      fill: #ffffff;
-    }
+        /* Prominent Join Telegram CTA button */
+        .telegram-btn {
+            background: linear-gradient(180deg, #68ffff 0%, #24ebff 45%, #00b8f0 100%);
+            border: 4px solid #e6ffff;
+            box-shadow:
+                0 0 22px rgba(0, 242, 255, 0.75),
+                0 0 44px rgba(0, 195, 255, 0.45),
+                inset 0 2px 6px rgba(255, 255, 255, 0.85);
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+            animation: pulseGlow 2.2s infinite ease-in-out;
+        }
 
-    /* Titles */
-    .mentor-title {
-      color: #f59e0b;
-      font-size: 13.5px;
-      font-weight: 600;
-      letter-spacing: 0.2px;
-      margin-bottom: 12px;
-    }
+        .telegram-btn:hover {
+            transform: translateY(-2px) scale(1.03);
+            box-shadow:
+                0 0 30px rgba(0, 242, 255, 0.95),
+                0 0 60px rgba(0, 195, 255, 0.65),
+                inset 0 2px 8px rgba(255, 255, 255, 0.95);
+        }
 
-    .main-heading {
-      font-size: 20px;
-      line-height: 1.35;
-      font-weight: 700;
-      color: #f8fafc;
-      margin-bottom: 20px;
-      padding: 0 4px;
-    }
+        .telegram-btn:active {
+            transform: scale(0.98);
+        }
 
-    /* Pill Badges */
-    .pill-container {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 8px;
-      margin-bottom: 24px;
-    }
+        @keyframes pulseGlow {
+            0%, 100% {
+                box-shadow:
+                    0 0 20px rgba(0, 242, 255, 0.65),
+                    0 0 40px rgba(0, 195, 255, 0.4),
+                    inset 0 2px 6px rgba(255, 255, 255, 0.85);
+            }
+            50% {
+                box-shadow:
+                    0 0 32px rgba(0, 242, 255, 0.95),
+                    0 0 58px rgba(0, 195, 255, 0.65),
+                    inset 0 2px 8px rgba(255, 255, 255, 0.95);
+            }
+        }
 
-    .pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      background: #151f32;
-      border: 1px solid #1e2d4a;
-      padding: 7px 12px;
-      border-radius: 10px;
-      font-size: 12.5px;
-      font-weight: 500;
-      color: #cbd5e1;
-    }
+        /* Bottom glowing JOIN NOW text */
+        .glow-text-white {
+            text-shadow:
+                0 0 10px rgba(255, 255, 255, 0.85),
+                0 0 24px rgba(0, 242, 255, 0.55);
+            transition: transform 0.25s ease, text-shadow 0.25s ease;
+        }
 
-    .pill svg {
-      width: 14px;
-      height: 14px;
-      flex-shrink: 0;
-    }
+        .glow-text-white:hover {
+            transform: scale(1.05);
+            text-shadow:
+                0 0 14px rgba(255, 255, 255, 1),
+                0 0 32px rgba(0, 242, 255, 0.85);
+        }
 
-    /* CTA Button */
-    .cta-btn {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      width: 100%;
-      padding: 15px 20px;
-      border-radius: 14px;
-      background: linear-gradient(180deg, #38bdf8 0%, #2563eb 100%);
-      color: #ffffff;
-      font-size: 16px;
-      font-weight: 700;
-      text-decoration: none;
-      box-shadow: 0 8px 24px rgba(37, 99, 235, 0.4);
-      transition: transform 0.15s ease, box-shadow 0.15s ease;
-      cursor: pointer;
-    }
-
-    .cta-btn:active {
-      transform: scale(0.98);
-      box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
-    }
-
-    .cta-btn svg {
-      width: 22px;
-      height: 22px;
-      fill: #ffffff;
-    }
-
-    /* Footer Guarantee */
-    .footer-note {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 6px;
-      margin-top: 18px;
-      font-size: 12px;
-      color: #64748b;
-      font-weight: 500;
-    }
-
-    .footer-note svg {
-      width: 14px;
-      height: 14px;
-      fill: #22c55e;
-    }
-  </style>
+        .subtitle-glow {
+            text-shadow: 0 0 10px rgba(0, 242, 255, 0.65);
+        }
+    </style>
 </head>
-<body>
+<body class="flex items-center justify-center p-4 sm:p-6">
 
-  <div class="card">
-    <!-- Top Pill Badge -->
-    <div class="top-badge">
-      <span class="status-dot"></span>
-      OFFICIAL STUDY HUB
-    </div>
+    <!-- Main Centered Neon Card -->
+    <main class="neon-card w-full max-w-[460px] rounded-[28px] px-5 py-7 sm:px-8 sm:py-9 flex flex-col items-center text-center relative">
 
-    <!-- ==================== PROFILE IMAGE SECTION ==================== -->
-    <!-- GitHub par apni image upload karke uska naam profile.png rakh dein, ya niche src change karein -->
-    <div class="avatar-wrapper">
-      <img src="gautamm.jpeg" alt="Profile" class="avatar-img" onerror="this.src='https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=300&auto=format&fit=crop&q=80'">
-      
-      <!-- Verified Tick Badge -->
-      <div class="verified-badge">
-        <svg viewBox="0 0 24 24">
-          <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
-        </svg>
-      </div>
-    </div>
-    <!-- ============================================================== -->
+        <!-- 1. Top White Rounded-Square Badge -->
+        <div class="bg-white rounded-[26px] p-2.5 sm:p-3 shadow-[0_8px_28px_rgba(0,0,0,0.65)] mb-6 sm:mb-7">
+            <div class="badge-circle w-[142px] h-[142px] sm:w-[158px] sm:h-[158px] rounded-full flex flex-col items-center justify-center px-3 text-[#020612]">
+                <!-- Cinema / Clapperboard SVG Icon -->
+                <svg class="w-8 h-8 sm:w-9 sm:h-9 mb-1" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M18 4l2 4h-3l-2-4h-2l2 4h-3l-2-4H8l2 4H7L5 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V4h-4z"/>
+                </svg>
+                <span class="text-[9px] sm:text-[10px] font-extrabold tracking-wide leading-tight uppercase">
+                    ALL NEW MOVIES
+                </span>
+                <span class="text-[22px] sm:text-[25px] font-black leading-none tracking-tight uppercase my-0.5">
+                    HD
+                </span>
+                <span class="text-[13px] sm:text-[15px] font-black leading-tight uppercase tracking-wide">
+                    UPDATES
+                </span>
+            </div>
+        </div>
 
-    <!-- Subtitle & Title -->
-    <div class="mentor-title">Gotam Jha &bull; Educator &amp; Mentor</div>
-    <h1 class="main-heading">Daily Free Study Notes, PDFs &amp; Exam Updates</h1>
+        <!-- 2. Main Bold White Serif Heading with Flanking Neon Stars -->
+        <div class="flex items-center justify-center gap-3 sm:gap-4 w-full mb-3">
+            <!-- Left Glowing Cyan Star -->
+            <svg class="neon-star w-6 h-6 sm:w-7 sm:h-7 flex-shrink-0 text-[#00f2ff]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2l2.9 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14l-5-4.87 7.1-1.01L12 2z"/>
+            </svg>
 
-    <!-- Feature Pills -->
-    <div class="pill-container">
-      <div class="pill">
-        <svg fill="none" stroke="#38bdf8" stroke-width="2" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
-        </svg>
-        Handwritten PDFs
-      </div>
+            <h1 class="font-display text-white font-extrabold text-[22px] sm:text-[26px] leading-[1.2] tracking-wide uppercase">
+                LATEST MOVIES &amp; WEB SERIES
+            </h1>
 
-      <div class="pill">
-        <svg fill="none" stroke="#fbbf24" stroke-width="2" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path>
-        </svg>
-        Daily Quizzes
-      </div>
+            <!-- Right Glowing Cyan Star -->
+            <svg class="neon-star w-6 h-6 sm:w-7 sm:h-7 flex-shrink-0 text-[#00f2ff]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2l2.9 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14l-5-4.87 7.1-1.01L12 2z"/>
+            </svg>
+        </div>
 
-      <div class="pill">
-        <svg fill="none" stroke="#4ade80" stroke-width="2" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9"></path>
-        </svg>
-        Exam Alerts
-      </div>
-    </div>
+        <!-- 3. Bright Cyan Subtitle -->
+        <p class="subtitle-glow text-[#00f2ff] font-extrabold text-[11px] sm:text-[13px] tracking-wider uppercase mb-5">
+            INDIA'S BEST MOVIE COMMUNITY 🎬
+        </p>
 
-    <!-- Telegram CTA Button -->
-    <a href="https://t.me/+GTSuDH43HV80Nzk1" class="cta-btn" target="_blank" rel="noopener noreferrer">
-      <svg viewBox="0 0 24 24">
-        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 00-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z"/>
-      </svg>
-      Join Telegram Channel
-    </a>
+        <!-- 4. Glowing Cyan Pill-Shaped Banner -->
+        <div class="neon-pill w-full max-w-[380px] rounded-full py-2.5 px-4 mb-7">
+            <span class="text-[#030714] font-black text-[11.5px] sm:text-[13px] tracking-wide uppercase">
+                🍿 BOLLYWOOD, HOLLYWOOD &amp; SOUTH 🎬
+            </span>
+        </div>
 
-    <!-- Trust Footer -->
-    <div class="footer-note">
-      <svg viewBox="0 0 24 24">
-        <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
-      </svg>
-      100% Free Educational Resources
-    </div>
-  </div>
+        <!-- 5. Prominent Glowing Telegram CTA Button -->
+        <a href="https://t.me/+FdGCb6sxzhI4NDJk"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="telegram-btn w-full max-w-[390px] rounded-full py-3.5 px-5 sm:py-4 sm:px-6 flex items-center justify-between gap-3 mb-8 no-underline cursor-pointer">
+            <!-- Left Dark Circular Telegram Icon -->
+            <span class="w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-[#060918] flex items-center justify-center flex-shrink-0 shadow-md">
+                <svg class="w-5 h-5 sm:w-6 sm:h-6 text-[#00f2ff] -ml-0.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M21.93 3.24l-3.35 16.06c-.25 1.12-.91 1.4-1.85.87l-5.11-3.77-2.46 2.37c-.27.27-.5.5-1.03.5l.37-5.21 9.48-8.56c.41-.37-.09-.57-.64-.2L4.63 12.68l-5.05-1.58c-1.1-.34-1.12-1.1.23-1.63l19.74-7.61c.92-.34 1.72.21 1.38 1.38z" transform="translate(1.2, 0.8) scale(0.92)"/>
+                </svg>
+            </span>
+
+            <!-- Button Text -->
+            <span class="font-display text-[#030714] font-black text-[17px] sm:text-[20px] leading-tight tracking-wide uppercase">
+                JOIN TELEGRAM<br>CHANNEL
+            </span>
+
+            <!-- Right Dark Circular Telegram Icon -->
+            <span class="w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-[#060918] flex items-center justify-center flex-shrink-0 shadow-md">
+                <svg class="w-5 h-5 sm:w-6 sm:h-6 text-[#00f2ff] -ml-0.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M21.93 3.24l-3.35 16.06c-.25 1.12-.91 1.4-1.85.87l-5.11-3.77-2.46 2.37c-.27.27-.5.5-1.03.5l.37-5.21 9.48-8.56c.41-.37-.09-.57-.64-.2L4.63 12.68l-5.05-1.58c-1.1-.34-1.12-1.1.23-1.63l19.74-7.61c.92-.34 1.72.21 1.38 1.38z" transform="translate(1.2, 0.8) scale(0.92)"/>
+                </svg>
+            </span>
+        </a>
+
+        <!-- 6. Vertically Stacked Feature Checklist -->
+        <ul class="w-full max-w-[360px] flex flex-col gap-4 text-left mb-8 px-1">
+            <li class="flex items-start gap-3">
+                <span class="text-lg leading-none mt-0.5 flex-shrink-0" aria-hidden="true">✅</span>
+                <span class="text-white font-extrabold text-[12.5px] sm:text-[13.5px] tracking-wide leading-snug uppercase">
+                    LATEST HD MOVIES &amp; WEB SERIES
+                </span>
+            </li>
+            <li class="flex items-start gap-3">
+                <span class="text-lg leading-none mt-0.5 flex-shrink-0" aria-hidden="true">🎬</span>
+                <span class="text-white font-extrabold text-[12.5px] sm:text-[13.5px] tracking-wide leading-snug uppercase">
+                    DAILY NEW RELEASES &amp; UPDATES
+                </span>
+            </li>
+            <li class="flex items-start gap-3">
+                <span class="text-lg leading-none mt-0.5 flex-shrink-0" aria-hidden="true">🔥</span>
+                <span class="text-white font-extrabold text-[12.5px] sm:text-[13.5px] tracking-wide leading-snug uppercase">
+                    BOLLYWOOD, HOLLYWOOD &amp; SOUTH DUBBED
+                </span>
+            </li>
+            <li class="flex items-start gap-3">
+                <span class="text-lg leading-none mt-0.5 flex-shrink-0" aria-hidden="true">⚡</span>
+                <span class="text-white font-extrabold text-[12.5px] sm:text-[13.5px] tracking-wide leading-snug uppercase">
+                    FAST &amp; EASY TELEGRAM ACCESS
+                </span>
+            </li>
+        </ul>
+
+        <!-- 7. Bottom Glowing "JOIN NOW !!" Link -->
+        <a href="https://t.me/+FdGCb6sxzhI4NDJk"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="glow-text-white font-display text-white font-black text-[28px] sm:text-[34px] tracking-wider uppercase no-underline">
+            JOIN NOW !!
+        </a>
+
+    </main>
 
 </body>
 </html>
